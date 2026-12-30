@@ -1,9 +1,9 @@
 {
-  "client_id": "https://valdemarlorensen-beep.github.io/ai-clock-oauth/client.json",
+  "client_id": "https://valdemarlorensen-beep.github.io/ai-clock-mcp-client/client.json",
   "client_name": "AI Clock",
   "application_type": "native",
   "redirect_uris": [
-    "http://127.0.0.1/cimd/callback"
+    "http://127.0.0.1:8765/callback"
   ],
   "grant_types": [
     "authorization_code",
